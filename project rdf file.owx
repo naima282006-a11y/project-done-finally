@@ -1,0 +1,3480 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/pmyls/ontologies/2026/3/untitled-ontology-42"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/pmyls/ontologies/2026/3/untitled-ontology-42">
+    <Prefix name="" IRI="http://www.semanticweb.org/pmyls/ontologies/2026/3/untitled-ontology-42/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="agro" IRI="http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="schema" IRI="https://schema.org/Person/"/>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://schema.org/Diet"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://schema.org/Person"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://schema.org/VegetarianDiet"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.ebi.ac.uk/efo/EFO_0009714"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnimalBasedFood"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BalancedDiet"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dietiatian"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Food"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FoodOrigin"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GeneralPublic"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HealthcareProfessional"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Macronutrient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Micronutrient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Mineral"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PlantBasedFood"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ProcessedFood"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Water"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WeightLossDiet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://schema.org/suitableForDiet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#IsAvoidedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affectedByDiet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#avoidsFood"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#followsDiet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCondition"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasOrigin"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasRecommendedFood"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSuitableFood"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#includesFood"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isConditionOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isFollowedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isIncludedInDiet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isMacroNutrientOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isMicroNutrientOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isNutritionInfoOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isOriginOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isStudiedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#recommendedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#recommendsDiet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#studiesNutrition"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/calories"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/category"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/email"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/gender"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/givenName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/height"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/weight"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#allergen"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#animalSource"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#countryOfOrigin"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dailyWaterIntakeRecommendation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#deficientNutrient"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#diagnosisMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#enrollmentYear"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#harvestSeason"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hospitalAffiliation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#icdCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#institution"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#licenseNo"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#major"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#mealFrequencyPerDay"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#medicalDegree"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#mineralName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nutrientAmount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#publicationCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#recommendedDailyIntake"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#regionName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#requiresEpipen"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#specialization"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#studentId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#supplementRecommendation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#symptomDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#targetWeightLossKg"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#vitaminType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#yearOfExperience"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Anemia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Asthma"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Banana"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Calcium"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Carbohydrate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ChickenBreast"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Danish"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Diabetes"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DrinkingWater"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DustAllergy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Fat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GoatMilk"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GoatMutton"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HealthyPlateDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hypertension"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IntermittentFastingDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Iron"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LactoVegetarianDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LambChop"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lentils"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LowCalorieDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Mineral_Water"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#OvoVegetarianDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PackagedJuice"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PollenAllergy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Protein"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rickets"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Scurvy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SouthAsianOrigin"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Spinach"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#VitaminB12"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#VitaminC"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#VitaminD3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#WhiteBread"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#WholeEgg"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Zinc"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+        <Class IRI="http://schema.org/Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <Class IRI="http://schema.org/Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="#studentId"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="#icdCode"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://schema.org/Person"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://schema.org/gender"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://schema.org/Person"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://schema.org/givenName"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://schema.org/VegetarianDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.ebi.ac.uk/efo/EFO_0009714"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnimalBasedFood"/>
+        <Class IRI="#Food"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BalancedDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Dietiatian"/>
+        <Class IRI="http://schema.org/Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GeneralPublic"/>
+        <Class IRI="http://schema.org/Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HealthcareProfessional"/>
+        <Class IRI="http://schema.org/Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Macronutrient"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Micronutrient"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Mineral"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PlantBasedFood"/>
+        <Class IRI="#Food"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProcessedFood"/>
+        <Class IRI="#Food"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Water"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WeightLossDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <Class IRI="#Dietiatian"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#BalancedDiet"/>
+        <Class IRI="#WeightLossDiet"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Macronutrient"/>
+        <Class IRI="#Micronutrient"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#PlantBasedFood"/>
+        <ObjectUnionOf>
+            <Class IRI="#AnimalBasedFood"/>
+            <Class IRI="#ProcessedFood"/>
+        </ObjectUnionOf>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+        <NamedIndividual IRI="#Anemia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.ebi.ac.uk/efo/EFO_0009714"/>
+        <NamedIndividual IRI="#Asthma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#BalancedDiet"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PlantBasedFood"/>
+        <NamedIndividual IRI="#Banana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mineral"/>
+        <NamedIndividual IRI="#Calcium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Macronutrient"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnimalBasedFood"/>
+        <NamedIndividual IRI="#ChickenBreast"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GeneralPublic"/>
+        <NamedIndividual IRI="#Danish"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.ebi.ac.uk/efo/EFO_0009714"/>
+        <NamedIndividual IRI="#Diabetes"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HealthcareProfessional"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Dietiatian"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HealthcareProfessional"/>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Dietiatian"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Water"/>
+        <NamedIndividual IRI="#DrinkingWater"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+        <NamedIndividual IRI="#DustAllergy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Macronutrient"/>
+        <NamedIndividual IRI="#Fat"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnimalBasedFood"/>
+        <NamedIndividual IRI="#GoatMilk"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnimalBasedFood"/>
+        <NamedIndividual IRI="#GoatMutton"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GeneralPublic"/>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#BalancedDiet"/>
+        <NamedIndividual IRI="#HealthyPlateDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.ebi.ac.uk/efo/EFO_0009714"/>
+        <NamedIndividual IRI="#Hypertension"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#WeightLossDiet"/>
+        <NamedIndividual IRI="#IntermittentFastingDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mineral"/>
+        <NamedIndividual IRI="#Iron"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#WeightLossDiet"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://schema.org/VegetarianDiet"/>
+        <NamedIndividual IRI="#LactoVegetarianDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnimalBasedFood"/>
+        <NamedIndividual IRI="#LambChop"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PlantBasedFood"/>
+        <NamedIndividual IRI="#Lentils"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#WeightLossDiet"/>
+        <NamedIndividual IRI="#LowCalorieDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#BalancedDiet"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Water"/>
+        <NamedIndividual IRI="#Mineral_Water"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://schema.org/VegetarianDiet"/>
+        <NamedIndividual IRI="#OvoVegetarianDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ProcessedFood"/>
+        <NamedIndividual IRI="#PackagedJuice"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#FoodOrigin"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+        <NamedIndividual IRI="#PollenAllergy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Macronutrient"/>
+        <NamedIndividual IRI="#Protein"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GeneralPublic"/>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+        <NamedIndividual IRI="#Rickets"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+        <NamedIndividual IRI="#Scurvy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#FoodOrigin"/>
+        <NamedIndividual IRI="#SouthAsianOrigin"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PlantBasedFood"/>
+        <NamedIndividual IRI="#Spinach"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://schema.org/VegetarianDiet"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Micronutrient"/>
+        <NamedIndividual IRI="#VitaminB12"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Micronutrient"/>
+        <NamedIndividual IRI="#VitaminC"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Micronutrient"/>
+        <NamedIndividual IRI="#VitaminD3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ProcessedFood"/>
+        <NamedIndividual IRI="#WhiteBread"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnimalBasedFood"/>
+        <NamedIndividual IRI="#WholeEgg"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GeneralPublic"/>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mineral"/>
+        <NamedIndividual IRI="#Zinc"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#Anemia"/>
+        <NamedIndividual IRI="#PackagedJuice"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#Asthma"/>
+        <NamedIndividual IRI="#LowCalorieDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+        <NamedIndividual IRI="#Anemia"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#includesFood"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+        <NamedIndividual IRI="#Banana"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+        <NamedIndividual IRI="#Anemia"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#Banana"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#Banana"/>
+        <NamedIndividual IRI="#VitaminC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <NamedIndividual IRI="#Banana"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+        <NamedIndividual IRI="#Fat"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+        <NamedIndividual IRI="#Protein"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+        <NamedIndividual IRI="#VitaminC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#ChickenBreast"/>
+        <NamedIndividual IRI="#Protein"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <NamedIndividual IRI="#ChickenBreast"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Danish"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCondition"/>
+        <NamedIndividual IRI="#Danish"/>
+        <NamedIndividual IRI="#Diabetes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#Diabetes"/>
+        <NamedIndividual IRI="#OvoVegetarianDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCondition"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+        <NamedIndividual IRI="#Diabetes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#recommendsDiet"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#recommendsDiet"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#DustAllergy"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <NamedIndividual IRI="#Fat"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+        <NamedIndividual IRI="#Fat"/>
+        <NamedIndividual IRI="#VitaminD3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#GoatMilk"/>
+        <NamedIndividual IRI="#Calcium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#GoatMutton"/>
+        <NamedIndividual IRI="#Protein"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <NamedIndividual IRI="#GoatMutton"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCondition"/>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+        <NamedIndividual IRI="#Hypertension"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#includesFood"/>
+        <NamedIndividual IRI="#HealthyPlateDiet"/>
+        <NamedIndividual IRI="#WholeEgg"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#Hypertension"/>
+        <NamedIndividual IRI="#IntermittentFastingDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+        <NamedIndividual IRI="#Diabetes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#avoidsFood"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+        <NamedIndividual IRI="#WhiteBread"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#includesFood"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+        <NamedIndividual IRI="#GoatMutton"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+        <NamedIndividual IRI="#Diabetes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+        <NamedIndividual IRI="#LactoVegetarianDiet"/>
+        <NamedIndividual IRI="#Rickets"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#includesFood"/>
+        <NamedIndividual IRI="#LactoVegetarianDiet"/>
+        <NamedIndividual IRI="#GoatMilk"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#LambChop"/>
+        <NamedIndividual IRI="#Zinc"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <NamedIndividual IRI="#LambChop"/>
+        <NamedIndividual IRI="#SouthAsianOrigin"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#Lentils"/>
+        <NamedIndividual IRI="#Protein"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <NamedIndividual IRI="#Lentils"/>
+        <NamedIndividual IRI="#SouthAsianOrigin"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#avoidsFood"/>
+        <NamedIndividual IRI="#LowCalorieDiet"/>
+        <NamedIndividual IRI="#PackagedJuice"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+        <NamedIndividual IRI="#Hypertension"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#includesFood"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+        <NamedIndividual IRI="#Lentils"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+        <NamedIndividual IRI="#Hypertension"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#PollenAllergy"/>
+        <NamedIndividual IRI="#OvoVegetarianDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+        <NamedIndividual IRI="#OvoVegetarianDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <NamedIndividual IRI="#Protein"/>
+        <NamedIndividual IRI="#Fat"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+        <NamedIndividual IRI="#Protein"/>
+        <NamedIndividual IRI="#VitaminB12"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCondition"/>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+        <NamedIndividual IRI="#Anemia"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#Rickets"/>
+        <NamedIndividual IRI="#LowCalorieDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <NamedIndividual IRI="#Scurvy"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#Spinach"/>
+        <NamedIndividual IRI="#Iron"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <NamedIndividual IRI="#Spinach"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#avoidsFood"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+        <NamedIndividual IRI="#ChickenBreast"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#includesFood"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+        <NamedIndividual IRI="#Spinach"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#WhiteBread"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <NamedIndividual IRI="#WholeEgg"/>
+        <NamedIndividual IRI="#Protein"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#followsDiet"/>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+        <NamedIndividual IRI="#LowCalorieDiet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCondition"/>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+        <Literal>ahmad@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+        <Literal>MALE</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2020</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+        <Literal>UOS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Ahmad_Nawaz"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#deficientNutrient"/>
+        <NamedIndividual IRI="#Anemia"/>
+        <Literal>vitamin b12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#Anemia"/>
+        <Literal>CBC</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#Anemia"/>
+        <Literal>D50-D64</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2023</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <Literal>UOS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Areeba_Liaqat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">64</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2022</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <Literal>UET</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Areeba_Tahir"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">54</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#Asthma"/>
+        <Literal>peak-flow-meter</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#Asthma"/>
+        <Literal>J45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2024</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <Literal>BZU</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Ayesha_Afzaal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">88</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+        <Literal>A balanced diet containing proteins, carbohydrates, vitamins, and minerals.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/name"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+        <Literal>Balanced diet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#mealFrequencyPerDay"/>
+        <NamedIndividual IRI="#BalancedDietPlan1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">16</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#Banana"/>
+        <Literal>fruits</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#harvestSeason"/>
+        <NamedIndividual IRI="#Banana"/>
+        <Literal>summer-and-autumn</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#Calcium"/>
+        <Literal>1000 mg DV</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#Calcium"/>
+        <Literal>1000mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/calories"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+        <Literal>4kcal/g</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+        <Literal>45-65%</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#Carbohydrate"/>
+        <Literal>100 mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#ChickenBreast"/>
+        <Literal>poultry</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#animalSource"/>
+        <NamedIndividual IRI="#ChickenBreast"/>
+        <Literal>Chicken</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Danish"/>
+        <Literal>dani@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Danish"/>
+        <Literal>male</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Danish"/>
+        <Literal>50 kg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#Diabetes"/>
+        <Literal>oral-glucose-tolerance-test</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#Diabetes"/>
+        <Literal>E10-E14</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+        <Literal>aisharaza@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hospitalAffiliation"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+        <Literal>Sadiq-Hospital</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+        <Literal>UET</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#medicalDegree"/>
+        <NamedIndividual IRI="#Dr_Aisha_Raza"/>
+        <Literal>MBBS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hospitalAffiliation"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <Literal>Sadik-hospital</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#licenseNo"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#specialization"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <Literal>Clinical-Dietition</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#yearOfExperience"/>
+        <NamedIndividual IRI="#Dr_Nimra_Malik"/>
+        <Literal>5 YEARS 2 MONTHS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+        <Literal>tariq@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hospitalAffiliation"/>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+        <Literal>Mubarak-Hospital</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+        <Literal>UOS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#medicalDegree"/>
+        <NamedIndividual IRI="#Dr_Tariq_Butt"/>
+        <Literal>MBBS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hospitalAffiliation"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <Literal>Mubarak-hospital</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#licenseNo"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">49</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#specialization"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <Literal>Sports-Dietition</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#yearOfExperience"/>
+        <NamedIndividual IRI="#Dr_Usman_Khan"/>
+        <Literal>2 YEARS 6 MONTHS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#DrinkingWater"/>
+        <Literal>2-3 litres</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#allergen"/>
+        <NamedIndividual IRI="#DustAllergy"/>
+        <Literal>dust-mites</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#DustAllergy"/>
+        <Literal>blood test</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#DustAllergy"/>
+        <Literal>J30.1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/calories"/>
+        <NamedIndividual IRI="#Fat"/>
+        <Literal>9kcal/g</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#Fat"/>
+        <Literal>20-35%</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#Fat"/>
+        <Literal>500 mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#GoatMilk"/>
+        <Literal>dairy</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#animalSource"/>
+        <NamedIndividual IRI="#GoatMilk"/>
+        <Literal>goat</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#GoatMutton"/>
+        <Literal>red-meat</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#animalSource"/>
+        <NamedIndividual IRI="#GoatMutton"/>
+        <Literal>goat</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+        <Literal>hamid@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+        <Literal>male</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Hamid_Akhtar"/>
+        <Literal>40 kg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#HealthyPlateDiet"/>
+        <Literal>A balanced diet that includes fruits, vegetables, whole grains, proteins, and healthy fats for overall health.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/name"/>
+        <NamedIndividual IRI="#HealthyPlateDiet"/>
+        <Literal>Healthy Plate Diet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#mealFrequencyPerDay"/>
+        <NamedIndividual IRI="#HealthyPlateDiet"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#Hypertension"/>
+        <Literal>bp-measure</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#Hypertension"/>
+        <Literal>I10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#Iron"/>
+        <Literal>8-18 mg DV</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#Iron"/>
+        <Literal>8mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+        <Literal>A low-carbohydrate, high-fat diet used for weight management.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/name"/>
+        <NamedIndividual IRI="#KetoDietPlan"/>
+        <Literal>Ketogenic Diet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#LactoVegetarianDiet"/>
+        <Literal>A plant-based diet that excludes meat and fish.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/name"/>
+        <NamedIndividual IRI="#LactoVegetarianDiet"/>
+        <Literal>Vegetarian Diet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#LambChop"/>
+        <Literal>red-meat</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#animalSource"/>
+        <NamedIndividual IRI="#LambChop"/>
+        <Literal>lamb</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#Lentils"/>
+        <Literal>legume</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#harvestSeason"/>
+        <NamedIndividual IRI="#Lentils"/>
+        <Literal>march-may</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">80</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2023</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <Literal>UOL</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Maryam_Yaqoob"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">83</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+        <Literal>A heart-healthy diet inspired by Mediterranean countries, rich in fruits, vegetables, whole grains, olive oil, fish, and nuts.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#mealFrequencyPerDay"/>
+        <NamedIndividual IRI="#MediterraneanDiet"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2020</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <Literal>UCP</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Naima_Aziz"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">85</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <Literal>feamle</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">65</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <Literal>UOS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Nimra_Malik"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#PackagedJuice"/>
+        <Literal>beverage</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#countryOfOrigin"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+        <Literal>Pakistan</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regionName"/>
+        <NamedIndividual IRI="#PakistaniOrigin"/>
+        <Literal>Punjab</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#allergen"/>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+        <Literal>peanut-product</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+        <Literal>skin-prick-test</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#PeanutAllergy"/>
+        <Literal>J30.1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#allergen"/>
+        <NamedIndividual IRI="#PollenAllergy"/>
+        <Literal>tree-pollen</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#PollenAllergy"/>
+        <Literal>blood-test</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#PollenAllergy"/>
+        <Literal>T7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+        <Literal>nadia@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+        <Literal>FEMALE</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2022</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+        <Literal>UOL</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Prof_Nadia_Iqbal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">56</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+        <Literal>sabahat@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+        <Literal>FEMALE</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2023</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+        <Literal>UET</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Prof_Sabahat_Sabir"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/calories"/>
+        <NamedIndividual IRI="#Protein"/>
+        <Literal>4kcal/g</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#Protein"/>
+        <Literal>10-35%</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#Protein"/>
+        <Literal>750 mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+        <Literal>rauf@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+        <Literal>male</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Rauf_Ali"/>
+        <Literal>50 kg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#deficientNutrient"/>
+        <NamedIndividual IRI="#Rickets"/>
+        <Literal>vitamin d</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#Rickets"/>
+        <Literal>X-ray</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#Rickets"/>
+        <Literal>E55</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#enrollmentYear"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2025</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#institution"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <Literal>UOS</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#publicationCount"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentId"/>
+        <NamedIndividual IRI="#Samreen_Rasheed"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">84</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#deficientNutrient"/>
+        <NamedIndividual IRI="#Scurvy"/>
+        <Literal>vitamin c</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <NamedIndividual IRI="#Scurvy"/>
+        <Literal>physical-exam</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#icdCode"/>
+        <NamedIndividual IRI="#Scurvy"/>
+        <Literal>E54</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#countryOfOrigin"/>
+        <NamedIndividual IRI="#SouthAsianOrigin"/>
+        <Literal>Bangladesh</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regionName"/>
+        <NamedIndividual IRI="#SouthAsianOrigin"/>
+        <Literal>South Asia</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#Spinach"/>
+        <Literal>leafy-green-vegetables</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#harvestSeason"/>
+        <NamedIndividual IRI="#Spinach"/>
+        <Literal>nov-march</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+        <Literal>A plant-based diet that excludes all animal-derived foods such as meat, dairy, eggs, and honey</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/name"/>
+        <NamedIndividual IRI="#VeganDiet"/>
+        <Literal>Vegan Diet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#VitaminB12"/>
+        <Literal>2.4-2.6 mcg DV</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#VitaminB12"/>
+        <Literal>40mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#recommendedDailyIntake"/>
+        <NamedIndividual IRI="#VitaminB12"/>
+        <Literal>1000mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#VitaminC"/>
+        <Literal>60-90 mg DV</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#VitaminC"/>
+        <Literal>50mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#recommendedDailyIntake"/>
+        <NamedIndividual IRI="#VitaminC"/>
+        <Literal>18mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#VitaminD3"/>
+        <Literal>15-20 mg DV</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#VitaminD3"/>
+        <Literal>40 mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#recommendedDailyIntake"/>
+        <NamedIndividual IRI="#VitaminD3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60mg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#WhiteBread"/>
+        <Literal>regined-grain-product</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/category"/>
+        <NamedIndividual IRI="#WholeEgg"/>
+        <Literal>poultry</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#animalSource"/>
+        <NamedIndividual IRI="#WholeEgg"/>
+        <Literal>hen</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/email"/>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+        <Literal>zarara@gmail.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+        <Literal>female</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <NamedIndividual IRI="#Zara_Amjad"/>
+        <Literal>66 kg</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <NamedIndividual IRI="#Zinc"/>
+        <Literal>8-11 mg DV</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nutrientAmount"/>
+        <NamedIndividual IRI="#Zinc"/>
+        <Literal>11mg</Literal>
+    </DataPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://schema.org/suitableForDiet"/>
+        <ObjectProperty IRI="#hasSuitableFood"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#IsAvoidedIn"/>
+        <ObjectProperty IRI="#avoidsFood"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#followsDiet"/>
+        <ObjectProperty IRI="#isFollowedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasCondition"/>
+        <ObjectProperty IRI="#isConditionOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <ObjectProperty IRI="#isMacroNutrientOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+        <ObjectProperty IRI="#isMicroNutrientOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <ObjectProperty IRI="#isNutritionInfoOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <ObjectProperty IRI="#isOriginOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasRecommendedFood"/>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#includesFood"/>
+        <ObjectProperty IRI="#isIncludedInDiet"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isStudiedBy"/>
+        <ObjectProperty IRI="#studiesNutrition"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#recommendedBy"/>
+        <ObjectProperty IRI="#recommendsDiet"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://schema.org/suitableForDiet"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#IsAvoidedIn"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#avoidsFood"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#followsDiet"/>
+        <Class IRI="http://schema.org/Person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasCondition"/>
+        <Class IRI="http://schema.org/Person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasRecommendedFood"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSuitableFood"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#includesFood"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isConditionOf"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isFollowedBy"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isIncludedInDiet"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isMacroNutrientOf"/>
+        <Class IRI="#Macronutrient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isMicroNutrientOf"/>
+        <Class IRI="#Micronutrient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isNutritionInfoOf"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isOriginOf"/>
+        <Class IRI="#FoodOrigin"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isStudiedBy"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#recommendedBy"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#recommendsDiet"/>
+        <Class IRI="#Dietiatian"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#studiesNutrition"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+            <Class IRI="#Dietiatian"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://schema.org/suitableForDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#IsAvoidedIn"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affectedByDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affectsMedicalCondition"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#avoidsFood"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#followsDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasCondition"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasMacroNutrient"/>
+        <Class IRI="#Macronutrient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasMicroNutrient"/>
+        <Class IRI="#Micronutrient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasNutritionInfo"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasOrigin"/>
+        <Class IRI="#FoodOrigin"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasRecommendedFood"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSuitableFood"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#includesFood"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isConditionOf"/>
+        <Class IRI="http://schema.org/Person"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isFollowedBy"/>
+        <Class IRI="http://schema.org/Person"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isIncludedInDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isMacroNutrientOf"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isMicroNutrientOf"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isNutritionInfoOf"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isOriginOf"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isStudiedBy"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+            <Class IRI="#Dietiatian"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#recommendedBy"/>
+        <Class IRI="#Dietiatian"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#recommendedForCondition"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#recommendsDiet"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#studiesNutrition"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/calories"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/category"/>
+        <Class IRI="#Food"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/description"/>
+        <ObjectUnionOf>
+            <Class IRI="http://schema.org/Diet"/>
+            <Class IRI="http://schema.org/MedicalCondition"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/email"/>
+        <Class IRI="http://schema.org/Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <Class IRI="http://schema.org/Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/givenName"/>
+        <Class IRI="http://schema.org/Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/height"/>
+        <Class IRI="http://schema.org/Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/name"/>
+        <ObjectUnionOf>
+            <Class IRI="http://schema.org/Diet"/>
+            <Class IRI="http://schema.org/MedicalCondition"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <Class IRI="http://schema.org/Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#allergen"/>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#animalSource"/>
+        <Class IRI="#AnimalBasedFood"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#countryOfOrigin"/>
+        <Class IRI="#FoodOrigin"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dailyWaterIntakeRecommendation"/>
+        <Class IRI="#Water"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#deficientNutrient"/>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#enrollmentYear"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#harvestSeason"/>
+        <Class IRI="#PlantBasedFood"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hospitalAffiliation"/>
+        <ObjectUnionOf>
+            <Class IRI="#Dietiatian"/>
+            <Class IRI="#HealthcareProfessional"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#icdCode"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#institution"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#licenseNo"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+            <Class IRI="#Dietiatian"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#major"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#mealFrequencyPerDay"/>
+        <Class IRI="http://schema.org/Diet"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#medicalDegree"/>
+        <Class IRI="#HealthcareProfessional"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#mineralName"/>
+        <Class IRI="#Mineral"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nutrientAmount"/>
+        <Class IRI="http://schema.org/NutritionInformation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#publicationCount"/>
+        <ObjectUnionOf>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000373"/>
+            <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+            <Class IRI="#Dietiatian"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#recommendedDailyIntake"/>
+        <Class IRI="#Micronutrient"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#regionName"/>
+        <Class IRI="#FoodOrigin"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#requiresEpipen"/>
+        <Class IRI="http://purl.obolibrary.org/obo/GSSO_011756"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#specialization"/>
+        <Class IRI="#Dietiatian"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#studentId"/>
+        <Class IRI="http://purl.obolibrary.org/obo/AGRO_00000374"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#supplementRecommendation"/>
+        <Class IRI="http://purl.obolibrary.org/obo/DOID_5113"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#symptomDescription"/>
+        <Class IRI="http://schema.org/MedicalCondition"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#targetWeightLossKg"/>
+        <Class IRI="#WeightLossDiet"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#vitaminType"/>
+        <Class IRI="#Micronutrient"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#yearOfExperience"/>
+        <Class IRI="#Dietiatian"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/calories"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/category"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/description"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/email"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/gender"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/givenName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/height"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/servingSize"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/weight"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#allergen"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#animalSource"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#countryOfOrigin"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dailyWaterIntakeRecommendation"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#deficientNutrient"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#diagnosisMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#enrollmentYear"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#harvestSeason"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hospitalAffiliation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#icdCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#institution"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#licenseNo"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#major"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#mealFrequencyPerDay"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#medicalDegree"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#mineralName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nutrientAmount"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#publicationCount"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#recommendedDailyIntake"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#regionName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#requiresEpipen"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#specialization"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#studentId"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#supplementRecommendation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#symptomDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#targetWeightLossKg"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#vitaminType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#yearOfExperience"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://purl.obolibrary.org/obo/AGRO_00000373</IRI>
+        <Literal>a person who conduct research</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://purl.obolibrary.org/obo/AGRO_00000373</IRI>
+        <Literal>Researcher</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://purl.obolibrary.org/obo/AGRO_00000374</IRI>
+        <Literal>any student of clg and uni</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://purl.obolibrary.org/obo/AGRO_00000374</IRI>
+        <Literal>Student</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://purl.obolibrary.org/obo/DOID_5113</IRI>
+        <Literal>A disease caused by the lack of an essential nutrient in the diet, such as vitamins or minerals, resulting in conditions like anemia, rickets, or scurvy.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://purl.obolibrary.org/obo/DOID_5113</IRI>
+        <Literal>Deficiency Disease</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://purl.obolibrary.org/obo/DOID_5113</IRI>
+        <Literal>Deficiency disease</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://purl.obolibrary.org/obo/GSSO_011756</IRI>
+        <Literal>An immune system reaction to a substance (allergen) that is harmless to most people. Examples include pollen allergy, dust allergy, and peanut allergy.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://purl.obolibrary.org/obo/GSSO_011756</IRI>
+        <Literal>Allergy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/Diet</IRI>
+        <Literal>A structured plan of food and drink consumption adopted for health, ethical, or personal reasons. Parent class for all diet types in this ontology.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/Diet</IRI>
+        <Literal>Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/MedicalCondition</IRI>
+        <Literal>A health condition, disease, disorder, or allergy that affects a person and may influence dietary recommendations. Includes chronic diseases, deficiency diseases, and allergies.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/MedicalCondition</IRI>
+        <Literal>Medical Condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/NutritionInformation</IRI>
+        <Literal>class having information about nutrition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/NutritionInformation</IRI>
+        <Literal>Nutrition Information</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/Person</IRI>
+        <Literal>An individual human being who may follow a diet, have a medical condition, or be a healthcare professional, researcher, or student within this ontology.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/Person</IRI>
+        <Literal>Person</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/VegetarianDiet</IRI>
+        <Literal>A diet that excludes meat and fish, relying primarily on plant-based foods. Includes variants such as lacto-vegetarian, ovo-vegetarian, and vegan diets.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/VegetarianDiet</IRI>
+        <Literal>Vegetarian Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/calories</IRI>
+        <Literal>The caloric energy content of a nutritional component, expressed in kilocalories per gram (kcal/g). Domain: NutritionInformation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/calories</IRI>
+        <Literal>calories</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/category</IRI>
+        <Literal>The food category or classification of a food item, such as dairy, poultry, legume, or leafy-green-vegetables. Domain: Food.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/category</IRI>
+        <Literal>category</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/description</IRI>
+        <Literal>A human-readable textual description of a diet plan or medical condition. Domain: Diet or MedicalCondition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/description</IRI>
+        <Literal>description</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/email</IRI>
+        <Literal>The email address of a person for contact purposes. Domain: Person; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/email</IRI>
+        <Literal>email</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/gender</IRI>
+        <Literal>The gender of a person. Accepted values include male, female, or other. Domain: Person; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/gender</IRI>
+        <Literal>gender</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/givenName</IRI>
+        <Literal>The given (first) name of a person. Domain: Person; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/givenName</IRI>
+        <Literal>given Name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/height</IRI>
+        <Literal>The height of a person, typically expressed in centimetres or metres. Domain: Person; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/height</IRI>
+        <Literal>height</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/name</IRI>
+        <Literal>The official name or title of a diet plan or medical condition. Domain: Diet or MedicalCondition; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/name</IRI>
+        <Literal>name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/servingSize</IRI>
+        <Literal>The recommended daily serving size or percentage of daily value (DV) for a nutritional component. Domain: NutritionInformation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/servingSize</IRI>
+        <Literal>serving Size</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/suitableForDiet</IRI>
+        <Literal>Relates a food item to a diet type for which it is suitable or compatible. Domain: Food; Range: Diet.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/suitableForDiet</IRI>
+        <Literal>suitable For Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://schema.org/weight</IRI>
+        <Literal>The body weight of a person, typically expressed in kilograms. Domain: Person; Range: xsd:integer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://schema.org/weight</IRI>
+        <Literal>weight</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.ebi.ac.uk/efo/EFO_0009714</IRI>
+        <Literal>A long-lasting medical condition that persists for an extended period and generally cannot be prevented by vaccines or cured by medication. Examples include diabetes and hypertension.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.ebi.ac.uk/efo/EFO_0009714</IRI>
+        <Literal>ChronicDisease</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AnimalBasedFood</IRI>
+        <Literal>Food items that are derived from animals, including meat, dairy products, eggs, and other animal-sourced ingredients.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AnimalBasedFood</IRI>
+        <Literal>Animal Based Food</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BalancedDiet</IRI>
+        <Literal>A diet that includes appropriate proportions of all essential nutrients including carbohydrates, proteins, fats, vitamins, and minerals to maintain good health.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BalancedDiet</IRI>
+        <Literal>Balanced Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Dietiatian</IRI>
+        <Literal>A qualified healthcare professional who specialises in dietetics, assessing and advising individuals on their nutritional needs and diet plans.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dietiatian</IRI>
+        <Literal>Dietitian</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Food</IRI>
+        <Literal>eadable items</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Food</IRI>
+        <Literal>Food</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#FoodOrigin</IRI>
+        <Literal>Represents the geographical or regional origin of a food item, including the country and region from which the food originates.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FoodOrigin</IRI>
+        <Literal>Food Origin</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#GeneralPublic</IRI>
+        <Literal>Ordinary members of the public who are not healthcare professionals, researchers, or students; general consumers of dietary information and diet plans.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GeneralPublic</IRI>
+        <Literal>General Public</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#HealthcareProfessional</IRI>
+        <Literal>A licensed medical professional such as a doctor or physician who provides medical care, diagnosis, and treatment to patients.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HealthcareProfessional</IRI>
+        <Literal>Healthcare Professional</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#IsAvoidedIn</IRI>
+        <Literal>Inverse of avoidsFood. Relates a food item to the diet plan(s) in which it is restricted or excluded. Domain: Food; Range: Diet.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#IsAvoidedIn</IRI>
+        <Literal>is Avoided In</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Macronutrient</IRI>
+        <Literal>Nutrients required by the body in large amounts that provide energy, including carbohydrates, proteins, and fats. Measured in grams and providing calories per gram.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Macronutrient</IRI>
+        <Literal>Macronutrient</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Micronutrient</IRI>
+        <Literal>Nutrients required by the body in small amounts, including vitamins and some minerals, which are essential for proper physiological function and disease prevention.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Micronutrient</IRI>
+        <Literal>Micronutrient</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Mineral</IRI>
+        <Literal>Inorganic nutrients such as calcium, iron, and zinc that are essential for various bodily functions including bone formation, oxygen transport, and enzyme activity.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Mineral</IRI>
+        <Literal>Mineral</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PlantBasedFood</IRI>
+        <Literal>Food items that are derived entirely from plant sources, including fruits, vegetables, legumes, grains, nuts, and seeds. Excludes all animal-derived products.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PlantBasedFood</IRI>
+        <Literal>Plant Based Food</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ProcessedFood</IRI>
+        <Literal>Food items that have been altered from their natural state through industrial processing, including addition of preservatives, artificial flavours, or other chemical modifications.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ProcessedFood</IRI>
+        <Literal>Processed Food</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Water</IRI>
+        <Literal>An essential nutrient and beverage that is vital for all biological processes, hydration, and metabolic functions. Includes drinking water and mineral water varieties.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Water</IRI>
+        <Literal>Water</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#WeightLossDiet</IRI>
+        <Literal>A specialised diet plan designed to reduce body weight by creating a caloric deficit through controlled food intake, including keto, low-calorie, and intermittent fasting approaches.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#WeightLossDiet</IRI>
+        <Literal>Weight Loss Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#affectedByDiet</IRI>
+        <Literal>Inverse of affectsMedicalCondition. Relates a medical condition to the diet(s) that influence it. Domain: MedicalCondition; Range: Diet.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#affectedByDiet</IRI>
+        <Literal>affected By Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#affectsMedicalCondition</IRI>
+        <Literal>Relates a diet to a medical condition that it impacts, either positively (therapeutic) or negatively. Domain: Diet; Range: MedicalCondition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#affectsMedicalCondition</IRI>
+        <Literal>affects Medical Condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#allergen</IRI>
+        <Literal>The specific substance or trigger that causes the allergic reaction, such as peanut-product, dust-mites, or tree-pollen. Domain: Allergy; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#allergen</IRI>
+        <Literal>allergen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#animalSource</IRI>
+        <Literal>The animal from which an animal-based food item is derived, such as chicken, goat, lamb, or hen. Domain: AnimalBasedFood; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#animalSource</IRI>
+        <Literal>animal Source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#avoidsFood</IRI>
+        <Literal>Relates a diet plan to a food item that is restricted or excluded from that diet. Domain: Diet; Range: Food.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#avoidsFood</IRI>
+        <Literal>avoids Food</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#countryOfOrigin</IRI>
+        <Literal>The country from which a food item or food origin instance originates. Domain: FoodOrigin; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#countryOfOrigin</IRI>
+        <Literal>country Of Origin</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#dailyWaterIntakeRecommendation</IRI>
+        <Literal>The recommended daily intake of water for a healthy adult, typically 2–3 litres per day. Domain: Water; Range: xsd:decimal.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dailyWaterIntakeRecommendation</IRI>
+        <Literal>daily Water Intake Recommendation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#deficientNutrient</IRI>
+        <Literal>The nutrient whose deficiency causes or is associated with this deficiency disease, e.g., vitamin B12 for anemia. Domain: DeficiencyDisease; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#deficientNutrient</IRI>
+        <Literal>deficient Nutrient</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#diagnosisMethod</IRI>
+        <Literal>The medical test or procedure used to diagnose a medical condition, such as CBC, X-ray, blood test, or oral-glucose-tolerance-test. Domain: MedicalCondition; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#diagnosisMethod</IRI>
+        <Literal>diagnosis Method</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#enrollmentYear</IRI>
+        <Literal>The year in which a researcher or student enrolled at their academic institution. Domain: Researcher or Student; Range: xsd:integer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#enrollmentYear</IRI>
+        <Literal>enrollment Year</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#followsDiet</IRI>
+        <Literal>Relates a person to the diet plan they are currently following. Domain: Person; Range: Diet.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#followsDiet</IRI>
+        <Literal>follows Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#harvestSeason</IRI>
+        <Literal>The season or months during which a plant-based food item is typically harvested, e.g., summer-and-autumn or nov-march. Domain: PlantBasedFood; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#harvestSeason</IRI>
+        <Literal>harvest Season</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasCondition</IRI>
+        <Literal>Relates a person to a medical condition they have been diagnosed with. Domain: Person; Range: MedicalCondition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasCondition</IRI>
+        <Literal>has Condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasMacroNutrient</IRI>
+        <Literal>Relates a nutritional component to an associated macronutrient. Domain: NutritionInformation; Range: Macronutrient.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasMacroNutrient</IRI>
+        <Literal>has Macro Nutrient</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasMicroNutrient</IRI>
+        <Literal>Relates a nutritional component to an associated micronutrient such as a vitamin. Domain: NutritionInformation; Range: Micronutrient.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasMicroNutrient</IRI>
+        <Literal>has Micro Nutrient</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasNutritionInfo</IRI>
+        <Literal>Relates a food item to its nutritional information, including macronutrients, micronutrients, minerals, and water content. Domain: Food; Range: NutritionInformation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasNutritionInfo</IRI>
+        <Literal>has Nutrition Info</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasOrigin</IRI>
+        <Literal>Relates a food item to its geographical origin. Domain: Food; Range: FoodOrigin.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasOrigin</IRI>
+        <Literal>has Origin</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hospitalAffiliation</IRI>
+        <Literal>The name of the hospital or medical facility with which a dietitian or healthcare professional is affiliated. Domain: Dietitian or HealthcareProfessional; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hospitalAffiliation</IRI>
+        <Literal>hospital Affiliation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#icdCode</IRI>
+        <Literal>The International Classification of Diseases (ICD) code assigned to a medical condition by the World Health Organisation, e.g., E10-E14 for Diabetes. Domain: MedicalCondition; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#icdCode</IRI>
+        <Literal>ICD Code</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#includesFood</IRI>
+        <Literal>Relates a diet plan to a food item that is included and recommended within that diet. Domain: Diet; Range: Food.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#includesFood</IRI>
+        <Literal>includes Food</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#institution</IRI>
+        <Literal>The academic institution (university or college) with which a researcher or student is affiliated, e.g., UOS, UET, BZU. Domain: Researcher or Student; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#institution</IRI>
+        <Literal>institution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isConditionOf</IRI>
+        <Literal>Inverse of hasCondition. Relates a medical condition to the person who has it. Domain: MedicalCondition; Range: Person.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#isConditionOf</IRI>
+        <Literal>is Condition Of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isFollowedBy</IRI>
+        <Literal>Inverse of followsDiet. Relates a diet to the persons who follow it. Domain: Diet; Range: Person.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#isFollowedBy</IRI>
+        <Literal>is Followed By</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isIncludedInDiet</IRI>
+        <Literal>Inverse of includesFood. Relates a food item to the diet plan(s) in which it is included. Domain: Food; Range: Diet.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#isIncludedInDiet</IRI>
+        <Literal>is Included In Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isNutritionInfoOf</IRI>
+        <Literal>Inverse of hasNutritionInfo. Relates a nutritional component to the food item(s) it belongs to. Domain: NutritionInformation; Range: Food.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#isNutritionInfoOf</IRI>
+        <Literal>is Nutrition Info Of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isOriginOf</IRI>
+        <Literal>Inverse of hasOrigin. Relates a food origin to the food item(s) that come from that region. Domain: FoodOrigin; Range: Food.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#isOriginOf</IRI>
+        <Literal>is Origin Of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#licenseNo</IRI>
+        <Literal>The professional license number assigned to a dietitian or healthcare professional by a regulatory authority. Domain: Dietitian; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#licenseNo</IRI>
+        <Literal>license No</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#major</IRI>
+        <Literal>The academic major or field of study of a researcher or student. Domain: Researcher or Student; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#major</IRI>
+        <Literal>major</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#mealFrequencyPerDay</IRI>
+        <Literal>The recommended number of meals or eating occasions per day prescribed by a diet plan. Domain: Diet; Range: xsd:integer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#mealFrequencyPerDay</IRI>
+        <Literal>meal Frequency Per Day</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#medicalDegree</IRI>
+        <Literal>The medical qualification or degree held by a healthcare professional, such as MBBS or MD. Domain: HealthcareProfessional; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#medicalDegree</IRI>
+        <Literal>medical Degree</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#mineralName</IRI>
+        <Literal>The name of the mineral nutrient, such as Calcium, Iron, or Zinc. Domain: Mineral; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#mineralName</IRI>
+        <Literal>mineral Name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#nutrientAmount</IRI>
+        <Literal>The amount or quantity of a nutrient present in a food item or supplement, expressed with its unit (e.g., 1000mg, 750 mg). Domain: NutritionInformation; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#nutrientAmount</IRI>
+        <Literal>nutrient Amount</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#publicationCount</IRI>
+        <Literal>The total number of academic publications authored or co-authored by a researcher, student, or dietitian. Domain: Researcher or Student or Dietitian; Range: xsd:int.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#publicationCount</IRI>
+        <Literal>publication Count</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#recommendedBy</IRI>
+        <Literal>Inverse of recommendsDiet. Relates a diet to the dietitian(s) who recommend it. Domain: Diet; Range: Dietitian.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#recommendedBy</IRI>
+        <Literal>recommended By</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#recommendedDailyIntake</IRI>
+        <Literal>The recommended daily intake (RDI) of a micronutrient for a healthy adult, as defined by dietary guidelines. Domain: Micronutrient; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#recommendedDailyIntake</IRI>
+        <Literal>recommended Daily Intake</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#recommendedForCondition</IRI>
+        <Literal>Relates a diet plan to a medical condition for which it is clinically recommended or beneficial. Domain: Diet; Range: MedicalCondition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#recommendedForCondition</IRI>
+        <Literal>recommended For Condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#recommendsDiet</IRI>
+        <Literal>Relates a dietitian to a diet plan they professionally recommend to their patients. Domain: Dietitian; Range: Diet.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#recommendsDiet</IRI>
+        <Literal>recommends Diet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#regionName</IRI>
+        <Literal>The name of the specific region within a country associated with a food origin, e.g., Punjab or South Asia. Domain: FoodOrigin; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#regionName</IRI>
+        <Literal>region Name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#requiresEpipen</IRI>
+        <Literal>Indicates whether the allergy is severe enough to require an epinephrine auto-injector (EpiPen) for emergency treatment. Domain: Allergy; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#requiresEpipen</IRI>
+        <Literal>requires Epipen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#specialization</IRI>
+        <Literal>The area of professional specialisation of a dietitian, such as Clinical-Dietitian or Sports-Dietitian. Domain: Dietitian; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#specialization</IRI>
+        <Literal>specialization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#studentId</IRI>
+        <Literal>The unique identification number assigned to a student by their academic institution. Each student must have exactly one student ID. Domain: Student; Range: xsd:integer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#studentId</IRI>
+        <Literal>student Id</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#studiesNutrition</IRI>
+        <Literal>Relates a person (typically a researcher or student) to nutritional information they are studying or researching. Domain: Person; Range: NutritionInformation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#studiesNutrition</IRI>
+        <Literal>studies Nutrition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#supplementRecommendation</IRI>
+        <Literal>A dietary supplement recommended for managing or treating a deficiency disease, e.g., iron supplements for anemia. Domain: DeficiencyDisease; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#supplementRecommendation</IRI>
+        <Literal>supplement Recommendation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#symptomDescription</IRI>
+        <Literal>A textual description of the symptoms associated with a medical condition. Domain: MedicalCondition; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#symptomDescription</IRI>
+        <Literal>symptom Description</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#targetWeightLossKg</IRI>
+        <Literal>The target amount of weight loss in kilograms that a weight loss diet plan aims to achieve. Domain: WeightLossDiet; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#targetWeightLossKg</IRI>
+        <Literal>target Weight Loss Kg</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#vitaminType</IRI>
+        <Literal>The type or classification of a vitamin micronutrient, indicating whether it is fat-soluble (e.g., D3) or water-soluble (e.g., B12, C). Domain: Micronutrient; Range: xsd:string.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#vitaminType</IRI>
+        <Literal>vitamin Type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#yearOfExperience</IRI>
+        <Literal>The number of years of professional experience of a dietitian in their field. Domain: Dietitian; Range: xsd:integer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#yearOfExperience</IRI>
+        <Literal>year Of Experience</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
